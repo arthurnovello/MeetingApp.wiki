@@ -16,11 +16,13 @@ Antes de criar uma branch nova, certifique-se de que você esta com a *master* a
 
     $ git pull origin master
 
-Agora começa a ficar perigoso. Nunca, nunca mesmo, trabalhe na *master branch*. Vamos relembrar como se cria repositórios.
+Agora começa a ficar perigoso. Nunca, nunca mesmo, trabalhe na *master branch*. Vamos relembrar como se cria *branches*.
 
 	$ git checkout -b branchName
 
 >Dica: As *branches* devem ser criadas com base em funcionalidade, não em paginas. Por exemplo, elas podem ser: fbAuth, editUserInfo, addingGulp, etc...
+
+[Lembre-se de seguir este padrão para nomear as *branches*.](https://github.com/arthurnovello/Holmes/wiki/Nomeando-Branches)
 
 Agora, após criar a sua *branch*, ela só existe localmente. Então nós precisamos criar-la no GitHub para que seus colegas possam ver-la e você possa realizar *pushes* nela.
 
