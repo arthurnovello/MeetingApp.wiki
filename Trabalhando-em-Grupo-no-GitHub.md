@@ -1,5 +1,7 @@
 # Trabalhando em Grupo no GitHub
 
+![](https://imgs.xkcd.com/comics/git_commit.png)
+
 **De**: [Simple Group Project Starting Guide for Github (DevMountain) [EN] ](https://gist.github.com/andrewtkemp1/fa8f28e867e17559b931c3f6de9a4b9e)
 
 O Grupo precisa concordar sobre a estrutura das pastas e dos seus nomes. MANTENHA AS PASTAS/ARQUIVOS COM NOMES CONSISTENTES e ORGANIZADOS. Isso vai te salvar de MUITO trabalho mais tarde. A pessoa responsável pela estrutura pode fazer isso diretamente na *master*. NUNCA mais trabalhe diretamente na *master* depois disso.
